@@ -1,5 +1,11 @@
 # Double Take — a spot-the-difference game
 
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/xuyh0707-pixel/double-take-spot-difference/rank.svg)
+![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/xuyh0707-pixel/double-take-spot-difference/reward.svg)
+
+Entered in the make.fun bounty: https://make.fun/bounty/best-spot-the-difference-game-20261215-0400
+
 An original spot-the-difference game built for the make.fun free bounty
 ($100 in USDC, 50 places paid, opens 2026-12-15 12:00 CST,
 closes 2026-12-16 12:00 CST).
