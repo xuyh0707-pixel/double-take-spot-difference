@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Double Take — Spot the Difference</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+  <header>
+    <div class="brand"><span class="logo">🐾</span><div><h1>Double Take</h1><p>Spot the difference · 5 cozy picture-book scenes · 35 differences</p></div></div>
+    <div class="remain" title="Differences still hiding in this scene">
+      <label>Still hiding</label>
+      <strong><span id="remain">7</span><small> to find</small></strong>
+      <div class="pips" id="pips"></div>
+    </div>
+    <div class="hud">
+      <div><label>Scene</label><strong id="sceneName">—</strong></div>
+      <div><label>Found</label><strong id="found">0 / 7</strong></div>
+      <div><label>Time</label><strong id="time">0:00</strong></div>
+      <div><label>Score</label><strong id="score">0</strong></div>
+      <div id="comboBox"><label>Streak</label><strong id="combo">—</strong></div>
+      <div><label>Mistakes</label><strong id="mistakes">0</strong></div>
+    </div>
+  </header>
+
+  <div class="bar"><div id="progress"></div></div>
+  <p id="msg" class="msg">Click a difference on either picture — it gets marked on both.</p>
+
+  <section class="boards" id="boards">
+    <figure><canvas id="left" width="640" height="480"></canvas><figcaption>Original</figcaption></figure>
+    <div class="vs" aria-hidden="true">vs</div>
+    <figure><canvas id="right" width="640" height="480"></canvas><figcaption>Changed</figcaption></figure>
+  </section>
+
+  <div class="controls">
+    <button id="hintBtn">💡 Hint (<span id="hints">3</span>)</button>
+    <button id="restartBtn">↻ Restart scene</button>
+    <button id="soundBtn">🔊 Sound on</button>
+    <span class="sceneDots" id="dots"></span>
+  </div>
+  <p class="keys">Keys: <b>H</b> hint · <b>R</b> restart · <b>M</b> mute · wrong clicks cost +5s and break your streak</p>
+
+  <div id="startOverlay" class="overlay">
+    <div class="card startCard">
+      <div class="bigLogo">🐱🔍</div>
+      <h2>Double Take</h2>
+      <p class="tag">Two cute pictures. Seven sneaky changes.<br>How sharp are your eyes?</p>
+      <ul class="how">
+        <li>👀 <b>Compare</b> the Original and the Changed picture</li>
+        <li>🎯 <b>Click</b> a difference on either side to mark both</li>
+        <li>🔥 <b>Chain finds</b> for streak bonuses — wrong clicks cost time</li>
+        <li>🏆 Clear all <b>5 scenes / 35 differences</b> for the Eagle Eye rank</li>
+      </ul>
+      <div class="sceneList">☕ Cozy Café &nbsp;·&nbsp; ❄️ Snowy Street &nbsp;·&nbsp; 🏖️ Sunny Beach<br>🌸 Spring Park &nbsp;·&nbsp; 📚 Quiet Library</div>
+      <button id="playBtn" class="play">▶ &nbsp;Start spotting</button>
+    </div>
+  </div>
+
+  <div id="overlay" class="overlay hidden">
+    <div class="card">
+      <h2 id="ovTitle">Scene complete!</h2>
+      <div class="stars" id="ovStars">★★★</div>
+      <p id="ovText"></p>
+      <button id="ovBtn">Next scene →</button>
+    </div>
+  </div>
+  <footer>Every scene is drawn in code — no images, no network, works offline. Find all 35 differences for the Eagle Eye rank.</footer>
+</main>
+<script src="src/main.js"></script>
+</body>
+</html>
